@@ -24,7 +24,7 @@ To use a script from this toolkit:
 5.	Run the script and follow the on-screen interactive prompts.
 
 
-### Contributing
+## Contributing
 This is a community project, and contributions are welcome! If you have ideas for a new script, a feature enhancement, or you've found a bug, please feel free to open an issue in the "Issues" tab of this repository.
 Disclaimer
 
