@@ -1,5 +1,3 @@
-Shared Calling Deployment Tool
-
 **Status**: Testing
 
 ### Description
