@@ -17,7 +17,7 @@ Every script application in this toolkit is built with three principles in mind:
 
 ## Getting Started
 To use a script from this toolkit:
-1.	Navigate to the specific folder for the tool you wish to use (e.g., Shared-Calling-Deployment).
+1.	Navigate to the specific file for the tool you wish to use.
 2.	Download the .ps1 script file.
 3.	Right-click the file, go to Properties, and select the Unblock checkbox at the bottom if it appears.
 4.	Open the script in a PowerShell console or the PowerShell ISE.
