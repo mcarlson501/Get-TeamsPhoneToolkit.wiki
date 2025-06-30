@@ -1,4 +1,4 @@
-# Shared Calling Deployment Tool
+Shared Calling Deployment Tool
 
 **Status**: Testing
 
