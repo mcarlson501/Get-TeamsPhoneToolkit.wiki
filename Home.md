@@ -10,7 +10,7 @@ This project is a work in progress, geared towards Technical Admins, Microsoft 3
 Core Philosophy
 
 Every script application in this toolkit is built with three principles in mind:
-2. Security First: Features like Read-Only mode, action confirmations, and detailed logging are built-in to prevent accidental changes and provide a clear audit trail.
+1. Security First: Features like Read-Only mode, action confirmations, and detailed logging are built-in to prevent accidental changes and provide a clear audit trail.
 2. User-Friendliness: Interactive menus, guided walkthroughs, and clear instructions make complex processes manageable.
 3. Real-World Execution: Scripts are designed to handle bulk operations and common administrative scenarios, moving beyond one-off commands.
 
